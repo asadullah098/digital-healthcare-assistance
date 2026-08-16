@@ -43,3 +43,68 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Firebase configuration files (SECURITY: Never commit these!)
+google-services.json
+GoogleService-Info.plist
+firebase.json
+.firebaserc
+
+# Environment variables (SECURITY: Never commit these!)
+.env
+.env.local
+.env.*.local
+.env.example
+
+# API Keys and Secrets
+*.key
+*.pem
+*.p12
+.credentials/
+
+# IDE specific files
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# iOS specific
+ios/Pods/
+ios/Podfile.lock
+Pods/
+*.xcworkspace/xcuserdata/
+
+# Android specific
+local.properties
+key.properties
+keystore.jks
+*.jks
+*.keystore
+
+# Generated files
+lib/firebase_options.dart
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+
+# OS specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Node modules (if used)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Other
+*.orig
+*.rej
+.gradle/
