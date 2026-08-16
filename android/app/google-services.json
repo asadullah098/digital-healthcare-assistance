@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "627455157936",
+    "project_id": "digital-healthcare-91e07",
+    "storage_bucket": "digital-healthcare-91e07.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:627455157936:android:4edf14d24aa35ea5e77d75",
+        "android_client_info": {
+          "package_name": "com.healthcare.digital_healthcare_assistance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlIRR0TknOuWUd8_3N2jgvNl_NU3PSSA4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
